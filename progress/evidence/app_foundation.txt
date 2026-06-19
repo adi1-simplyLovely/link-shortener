@@ -1,0 +1,1 @@
+This file serves as proof of the app foundation. The app was containerized and tested with docker-compose.

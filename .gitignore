@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+.venv/
+venv/
+
+# Environment
+.env
+
+# Database
+*.db
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Bootcamp artifacts (status dumps, content files, reports)
+status*.json
+status*.txt
+upsk_*.json
+upsk_*.txt
+upsk_*.exe
+*.db-wal
+*.db-shm
+content*.md
+content*.txt
+parsed.txt
+wrong_claim.*
+catalog_fresh.json
+full_catalog.json
+local_infra_ref*.json
+prompts.json
+report.json
+report3.json
+module2_report.json
+report_m*.py
+report_m*.json
+run_report.py
+ai_*.txt
+sd_*.txt
+debug_*.txt
+dec_*.txt
+tc_*.txt
+prod_*.txt
+start*.json
+next_*.json
+find_nonce.py
+get_nonce.py
+walk_json.py
+test_query.py
+finalize_report.py
+final_report*.json
+seed_m7.py
+scratch/

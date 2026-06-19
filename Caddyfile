@@ -1,0 +1,21 @@
+{
+    email ${ACME_EMAIL}
+}
+
+${DOMAIN_NAME} {
+    reverse_proxy api:8000
+    
+    # Security headers
+    header {
+        # disable FLoC tracking
+        Permissions-Policy interest-cohort=()
+        # enable HSTS
+        Strict-Transport-Security max-age=31536000;
+        # disable clients from sniffing the media type
+        X-Content-Type-Options nosniff
+        # clickjacking protection
+        X-Frame-Options DENY
+        # keep referrer information in same-origin
+        Referrer-Policy  no-referrer-when-downgrade
+    }
+}
